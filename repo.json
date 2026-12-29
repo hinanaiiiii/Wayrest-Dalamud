@@ -3,7 +3,7 @@
     "Author": "Severance",
     "Name": "断肢 · Severance · Wayrest 测试版",
     "InternalName": "Severance",
-    "AssemblyVersion": "0.2.62.64",
+    "AssemblyVersion": "0.2.62.68",
     "Punchline": "普通模式与 GPose 可直接播放 40 个场景，支持 13 组地区卫兵和独立设置后方助手。",
     "Description": "手动切割默认保留游戏行动，分离部分单独模拟。可在「手动」页切换。场景模式下，在「场景」页选择动作和演员并直接执行。普通模式仅本机显示，使用自己作为目标，移动时停止。需要 Penumbra，集体动作另需 Brio。支持帝国兵、游戏人形 NPC 和 Glamourer 外观预设。",
     "ApplicableVersion": "any",
@@ -13,8 +13,8 @@
       "physics"
     ],
     "RepoUrl": "https://github.com/hinanaiiiii/Wayrest-Dalamud",
-    "Changelog": "颈部切面改为按实际模型边缘绑定。场景由插件直接执行，移除外部动作联动。",
-    "LastUpdate": 1798519928,
+    "Changelog": "修复斩首与双腿组合切割时腿部切面拉伸，改善贴图与头颈跟随。新增中英文界面、颈部切面高度调节、平常表情及手动表情开关。请清除旧效果并重新触发。",
+    "LastUpdate": 1798537871,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -24,8 +24,8 @@
     "CanUnloadAsync": false,
     "SupportsProfiles": true,
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.64/Severance.zip",
-    "DownloadLinkUpdate": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.64/Severance.zip",
-    "DownloadLinkTesting": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.64/Severance.zip"
+    "DownloadLinkInstall": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.68/Severance.zip",
+    "DownloadLinkUpdate": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.68/Severance.zip",
+    "DownloadLinkTesting": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.68/Severance.zip"
   }
 ]
