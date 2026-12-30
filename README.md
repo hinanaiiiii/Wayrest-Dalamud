@@ -1,4 +1,4 @@
-# 断肢 · Wayrest 0.2.62.69 测试版
+# 断肢 · Wayrest 0.2.62.71 测试版
 
 Wayrest 含虚构暴力场景与肢体分离效果。
 
@@ -34,7 +34,9 @@ Open `/severance` and choose English in the Language menu, or enter `/severance 
 ### 安装与更新
 
 国服卫月 API 15，支持 FFXIVClientStructs 7.58.1.9792、7.58.1.9794 和 7.58.1.9870。需要启用 Penumbra。集体动作中的临时演员需要 Brio。使用外观预设时需启用 Glamourer。
-同一时间只加载一份 Severance。更新后先恢复旧效果并重新触发。已生成的模型不会自动重建。
+同一时间只加载一份 Severance。更新前请先点击「恢复全部」，更新后重新准备场景。
+
+0.2.62.71 修复了敖龙族角色穿着共用上衣时，低头或弯腰导致颈肩提前出现缝隙的问题。原有的颈部切面下移设置可以继续使用。
 
 ### 使用
 
@@ -46,8 +48,8 @@ Open `/severance` and choose English in the Language menu, or enter `/severance 
 
 ### 发布文件
 
-[下载 Severance.zip](https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.69/Severance.zip) · [发布记录](https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/tag/v0.2.62.69)
+[下载 Severance.zip](https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.71/Severance.zip) · [发布记录](https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/tag/v0.2.62.71)
 
-SHA-256 为 `849e846a1b7d0ea3a3999e72952a5155008bf5eefd556f88aa86b2426d3b4251`。
+SHA-256 为 `4e792c9c109b52de72c5a135039b96b0aa1b5b517f830f4a649cdf3c6f40f35f`。
 
 Wayrest 插件测试版基于 Severance 国服版，场景资源来自 Pama Deadly Furniture、Interactive Gallows 及配套动画。感谢原作者和移植贡献者。

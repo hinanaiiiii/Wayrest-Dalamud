@@ -3,7 +3,7 @@
     "Author": "Severance",
     "Name": "断肢 · Severance · Wayrest 测试版",
     "InternalName": "Severance",
-    "AssemblyVersion": "0.2.62.69",
+    "AssemblyVersion": "0.2.62.71",
     "Punchline": "普通模式与 GPose 可直接播放 40 个场景，支持 13 组地区卫兵和独立设置后方助手。",
     "Description": "手动切割默认保留游戏行动，分离部分单独模拟。可在「手动」页切换。场景模式下，在「场景」页选择动作和演员并直接执行。普通模式仅本机显示，使用自己作为目标，移动时停止。需要 Penumbra，集体动作另需 Brio。支持帝国兵、游戏人形 NPC 和 Glamourer 外观预设。",
     "ApplicableVersion": "any",
@@ -13,8 +13,8 @@
       "physics"
     ],
     "RepoUrl": "https://github.com/hinanaiiiii/Wayrest-Dalamud",
-    "Changelog": "新增对 FFXIVClientStructs 7.58.1.9870 的场景支持，保留 9792 和 9794 兼容性。其他版本继续显示兼容性提示。",
-    "LastUpdate": 1798543257,
+    "Changelog": "修正敖龙族使用共用上衣模型时，场景中低头、弯腰会使颈肩提前裂开的问题。保留原领口和颈部权重，等动作到达分离帧才切换跟随。请先恢复全部，再重新准备场景。",
+    "LastUpdate": 1798605551,
     "DownloadCount": 0,
     "IsHide": false,
     "IsTestingExclusive": false,
@@ -24,9 +24,9 @@
     "CanUnloadAsync": false,
     "SupportsProfiles": true,
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.69/Severance.zip",
-    "DownloadLinkUpdate": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.69/Severance.zip",
-    "DownloadLinkTesting": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.69/Severance.zip"
+    "DownloadLinkInstall": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.71/Severance.zip",
+    "DownloadLinkUpdate": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.71/Severance.zip",
+    "DownloadLinkTesting": "https://github.com/hinanaiiiii/Wayrest-Dalamud/releases/download/v0.2.62.71/Severance.zip"
   },
   {
     "Author": "FaceLight",
